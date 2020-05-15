@@ -38,14 +38,14 @@ Voici la liste des propriétés disponibles.
 |Propriétés | Types | Descriptions |
 | --- | --- | --- |
 |target|String | Nom de l'objet du formulaire 4D qui sera la cible de l'opération.|
-|activeColor|String|(optionnel) La couleur active lorsque la zone de saisie reçois le focus. Par défaut, la couleur correspond à celle de FLabel_obj|
-|inactiveColor|String|(optionnel) La couleur lorsque la zone de saisie n'a pas le focus. Par défaut, elle sera #AAAAAA|
-|fontSize|Number|(optionnel) La taille de la police du label. Par défaut, cela sera la taille de la police du FLabel_obj|
-|placeholder|String|(optionnel) Le Placeholder sera utilisé comme label. Par défaut, il s'agit du Placeholder du target |
-|offset|Number|(optionnel) Espace entre le target et le label. Par défaut, il est de 3 pixel |
-|position|String|(optionnel) La position du label, il peut être "top" ou "left". Par défaut, c'est la valeur "top"|
-|noPlaceholder|Boolean|(optionnel) Si vous voulez toujours afficher le label au lieu du Placeholder. Par défaut, c'est à False|
-|formEvent|Number|(optionnel) Peut être utilisé pour simuler un événement de formulaire spécifique si vous souhaitez déclencher un effet à partir d'un autre contexte. Par défaut, il utilisera la valeur renvoyée par `Form event code`|
-|placeholderFontColor|String|(optionnel) Couleur de la police du placeholder. Par défaut, ce sera #AAAAAA|
-|animationType|String|(optionnel) Le type d'animation que vous souhaitez utiliser lorsque le placeholder est remplacé par un label. La liste des animations se trouve dans le Lab, dans l'exemple **HDI Object Animation**. Voici la liste des animations disponibles [Animation Types](https://github.com/AJARProject/AJUI_Animate/wiki/7.-Animation-Type)|
-|duration|Number|(optionnel) Durée de la transition. Par défaut, elle est de 700 millisecondes|
+|activeColor|String|(optionnel) La couleur active lorsque la zone de saisie reçois le focus. Par défaut, la couleur correspond à celle de FLabel_obj.|
+|inactiveColor|String|(optionnel) La couleur lorsque la zone de saisie n'a pas le focus. Par défaut, elle sera #AAAAAA.|
+|fontSize|Number|(optionnel) La taille de la police du label. Par défaut, cela sera la taille de la police du FLabel_obj.|
+|placeholder|String|(optionnel) Le Placeholder sera utilisé comme label. Par défaut, il s'agit du Placeholder du target. |
+|offset|Number|(optionnel) Espace entre le target et le label. Par défaut, il est de 3 pixels. |
+|position|String|(optionnel) La position du label, il peut être "top" ou "left". Par défaut, c'est la valeur "top".|
+|noPlaceholder|Boolean|(optionnel) Si vous voulez toujours afficher le label au lieu du Placeholder. Par défaut, c'est à False. |
+|formEvent|Number|(optionnel) Peut être utilisé pour simuler un événement de formulaire spécifique si vous souhaitez déclencher un effet à partir d'un autre contexte. Par défaut, il utilisera la valeur renvoyée par `Form event code`.|
+|placeholderFontColor|String|(optionnel) Couleur de la police du placeholder. Par défaut, ce sera #AAAAAA.|
+|animationType|String|(optionnel) Le type d'animation que vous souhaitez utiliser lorsque le placeholder est remplacé par un label. La liste des animations se trouve dans le Lab, dans l'exemple **HDI Object Animation**. Voici la liste des animations disponibles. [Animation Types](https://github.com/AJARProject/AJUI_Animate/wiki/7.-Animation-Type)|
+|duration|Number|(optionnel) Durée de la transition. Par défaut, elle est de 700 millisecondes.|
