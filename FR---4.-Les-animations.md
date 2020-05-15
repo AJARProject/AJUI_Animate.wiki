@@ -7,8 +7,6 @@ Voici l’ensemble des propriétés utilisées par les différentes fonctions me
 | target | String | Nom de l’objet de formulaire 4D qui va être la cible de l’opération. |
 | duration | Longint | Durée de l’opération. Valeur en millisecondes. |
 | offset | Longint | Valeur exprimée en pixel avec un positionnement propre à chaque type d’animation.<br><br> Il est possible de passer la valeur -1 à un offset. L’offset prendra alors la valeur permettant de sortir l’objet de formulaire (target) de la fenêtre du formulaire en fonction de l’orientation.<br><br> Ce raccourci ne fonctionne que pour les animations prenant en compte l’offset et l’orientation. |
-| delay | Longint | Délai d’attente avant le lancement de l'animation. Valeur en millisecondes. * 0 par défaut |
-| frequency | Longint | Il définit le ratio de rétrécissement ou d’agrandissement. |
 | factor | Real | It defines the ratio of shrinkage or enlargement. |
 | orientation | String | Il définit l’orientation du déplacement. (up, down, left, right) |
 | hideAtTheEnd | Boolean | Il définit si le **target** restera affiché ou pas à la fin de l’animation. |
