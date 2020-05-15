@@ -2,7 +2,7 @@
 
 ## Installation
 
-**AJUI_Animate** must be installed in the Components folder of your 4D project with a second component AJ_Math providing additional Mathematical functions.
+**AJUI_Animate** must be installed in the Components folder of your 4D project with a second component **AJ_Math** providing additional Mathematical functions.
 
 <p align="center">
   <img src="https://github.com/AJARProject/AJUI_Animate/blob/master/wikiMedia/Folder.png">
