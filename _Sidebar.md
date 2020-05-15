@@ -26,3 +26,4 @@
   * [Méthodes du composant](https://github.com/AJARProject/AJUI_Animate/wiki/FR---3.-Méthodes-du-composant)
   * [Les animations](https://github.com/AJARProject/AJUI_Animate/wiki/FR---4.-Les-animations)
   * [Gestion des processus d’AJUI_Animate](https://github.com/AJARProject/AJUI_Animate/wiki/FR---5.-Gestion-des-processus-d’AJUI_Animate)
+  * [Floating Label](https://github.com/AJARProject/AJUI_Animate/wiki/FR---6.-Floating-Label)
