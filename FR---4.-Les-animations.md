@@ -377,8 +377,8 @@ $animation.bounceInUp()
 * hideAtTheEnd (False)
 
 **zoomOut**
-1. target
-1. duration (1000)
-1. factor (0.5)
-1. offset (100)
-1. orientation (none)
+* target
+* duration (1000)
+* factor (0.5)
+* offset (100)
+* orientation (none)
