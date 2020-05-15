@@ -32,353 +32,353 @@ $animation.bounceInUp()
 
 **backIn**
 * target
-* duration (1000)
-* factor (1)
-* offset (200)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 200
+* orientation: right
+* hideAtTheEnd: False
 
 **backOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (200)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 200
+* orientation: right
+* hideAtTheEnd: False
 
 **backInOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (200)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 200
+* orientation: right
+* hideAtTheEnd: False
 
 **bounce**
 * target
-* duration (200)
-* offset (40)
-* orientation (none)
-* hideAtTheEnd (False)
+* duration: 200
+* offset: 40
+* orientation: none
+* hideAtTheEnd: False
 
 **bounceIn**
 * target
-* duration (1000)
-* factor (1)
-* offset (300)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 300
+* orientation: right
+* hideAtTheEnd: False
 
 **bounceOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (300)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 300
+* orientation: right
+* hideAtTheEnd: False
 
 **bounceInOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (200)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 200
+* orientation: right
+* hideAtTheEnd: False
 
 **circIn**
 * target
-* duration (1000)
-* factor (1)
-* offset (500)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 500
+* orientation: right
+* hideAtTheEnd: False
 
 **circOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (500)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 500
+* orientation: right
+* hideAtTheEnd: False
 
 **circInOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (500)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 500
+* orientation: right
+* hideAtTheEnd: False
 
 **cubicIn**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **cubicOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **cubicInOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **elastic**
 * target
-* duration (1000)
-* factor (1)
-* offset (100)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 100
+* orientation: right
+* hideAtTheEnd: False
 
 **elasticIn**
 * target
-* duration (1000)
-* factor (1)
-* offset (100)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 100
+* orientation: right
+* hideAtTheEnd: False
 
 **elasticOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (100)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 100
+* orientation: right
+* hideAtTheEnd: False
 
 **elasticInOut**
 * target
-* duration (1000)
-* factor (1)
-* offset (100)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 1
+* offset: 100
+* orientation: right
+* hideAtTheEnd: False
 
 **expoIn**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **expoOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **expoInOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **flash**
 * target
-* duration (1000)
-* frequency (10)
-* iterations (2)
+* duration: 1000
+* frequency: 10
+* iterations: 2
 
 **heartbeat**
 * target
-* duration (200)
-* iterations (3)
-* delay (500)
-* factor (1.2)
+* duration: 200
+* iterations: 3
+* delay: 500
+* factor: 1.2
 
 **jump**
 * target
-* duration (200)
-* iterations (4)
-* offset (30)
-* orientation (none)
+* duration: 200
+* iterations: 4
+* offset: 30
+* orientation: none
 
 **pulse**
 * target
-* duration (400)
-* iterations (3)
-* factor (1.2)
+* duration: 400
+* iterations: 3
+* factor: 1.2
 
 **quadIn**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quadOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quadInOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quartIn**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quartOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quartInOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quintIn**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quintOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **quintInOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **shakeNo**
 * target
-* duration (100)
-* offset (50)
-* hideAtTheEnd (False)
+* duration: 100
+* offset: 50
+* hideAtTheEnd: False
 
 **shakeYes**
 * target
-* duration (100)
-* offset (30)
-* hideAtTheEnd (False)
+* duration: 100
+* offset: 30
+* hideAtTheEnd: False
 
 **sineIn**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **sineOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **sineInOut**
 * target
-* duration (2000)
-* factor (0.3)
-* offset (250)
-* orientation (right)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.3
+* offset: 250
+* orientation: right
+* hideAtTheEnd: False
 
 **slide**
 * target
-* duration (1000)
-* offset (100)
-* orientation  (none)
-* hideAtTheEnd (False)
+* duration: 1000
+* offset: 100
+* orientation : none
+* hideAtTheEnd: False
 
 **slideIn**
 * target
-* duration (1000)
-* offset (100)
-* orientation (none)
-* hideAtTheEnd (False)
+* duration: 1000
+* offset: 100
+* orientation: none
+* hideAtTheEnd: False
 
 **slideOut**
 * target
-* duration (1000)
-* offset (100)
-* orientation (none)
-* hideAtTheEnd (False)
+* duration: 1000
+* offset: 100
+* orientation: none
+* hideAtTheEnd: False
 
 **swingFromTo**
 * target
-* duration (2000)
-* factor (0.1)
-* offset (200)
-* orientation (none)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.1
+* offset: 200
+* orientation: none
+* hideAtTheEnd: False
 
 **swingFrom**
 * target
-* duration (2000)
-* factor (0.1)
-* offset (200)
-* orientation (none)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.1
+* offset: 200
+* orientation: none
+* hideAtTheEnd: False
 
 **swingTo**
 * target
-* duration (2000)
-* factor (0.1)
-* offset (200)
-* orientation (none)
-* hideAtTheEnd (False)
+* duration: 2000
+* factor: 0.1
+* offset: 200
+* orientation: none
+* hideAtTheEnd: False
 
 **zoomIn**
 * target
-* duration (1000)
-* factor (0.5)
-* offset (500)
-* orientation (none)
-* hideAtTheEnd (False)
+* duration: 1000
+* factor: 0.5
+* offset: 500
+* orientation: none
+* hideAtTheEnd: False
 
 **zoomOut**
 * target
-* duration (1000)
-* factor (0.5)
-* offset (100)
-* orientation (none)
+* duration: 1000
+* factor: 0.5
+* offset: 100
+* orientation: none
