@@ -12,4 +12,4 @@ Voici les différentes phases qui sont réalisées lorsque vous allez exécuter 
 
 3. **Lancement d’un processus** :  Un nouveau processus local va être lancé afin gérer la réalisation des animations. L’identifiant du processus est mémorisé en interne via le **storage** de 4D.
 
-4. **Clôture du processus** : On supprime l’identifiant du processus du **storage**, un callback est lancé si il est spécifié et que la méthode existe et on stoppe le processus.
+4. **Clôture du processus** : On supprime l’identifiant du processus du **storage**, un callback est lancé si il est spécifié et que la méthode existe et pour finir on stoppe le processus.
