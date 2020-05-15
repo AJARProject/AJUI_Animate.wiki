@@ -15,9 +15,9 @@ Voici l’ensemble des propriétés utilisées par les différentes fonctions me
 | callback | String | Nom de la méthode a exécuté à la fin d’une animation. Disponible pour chaque animation |
 | callbackParams | Object | On peut passer des paramètres au callback via un objet. |
 
-:warning: Chaque animation dispose d’attributs qui lui sont propres (voir la liste ci-dessous). Associer un autre type d'attribut  n’aura aucun effet. Par exemple : définir l’attribut **factor** à la fonction membre bounce, n’aura aucun effet sur cette animation !
+:warning: Chaque animation dispose de propriétés qui lui sont propres (voir la liste ci-dessous). Associer un autre type de propriété  n’aura aucun effet. Par exemple : définir la propriété **factor** à la fonction membre bounce, n’aura aucun effet sur cette animation !
 
-Ces attributs sont bien sûr modifiables si vous le souhaitez. Par exemple pour changer l’offset de l’animation **bounceInUp** il vous suffira de définir l’offset désiré en écrivant le code suivant : 
+Les valeurs associées à ces propriétés sont bien sûr modifiables si vous le souhaitez. Par exemple pour changer l’offset de l’animation **bounceInUp** il vous suffira de définir l’offset désiré en écrivant le code suivant : 
 
 ```
 C_OBJECT($animation)
