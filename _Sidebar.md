@@ -11,6 +11,7 @@
   * [Component methods](https://github.com/AJARProject/AJUI_Animate/wiki/3.-Component-methods)
   * [Animations](https://github.com/AJARProject/AJUI_Animate/wiki/4.-Animations)
   * [AJUI_Animate Process Management](https://github.com/AJARProject/AJUI_Animate/wiki/5.-AJUI_Animate-Process-Management)
+  * [Floating Label](https://github.com/AJARProject/AJUI_Animate/wiki/6.-Floating-label)
 
 
 **Manuel d'utilisation** :fr:
