@@ -9,3 +9,6 @@ Cette méthode 4D récupère dans la variable objet **Form.AJUI_Animate_formObje
 
 **formResetObjectsCoordinates** ( ) : 
 Cette méthode 4D déplace l’ensemble des objets du formulaire en utilisant les coordonnées stockées dans la variable objet **Form.AJUI_Animate_formObjects**.
+
+**stopAnimation** ( ) : 
+Nettoie tous les ids des process dans le storage (AJUI_AnimateProcess_col)
