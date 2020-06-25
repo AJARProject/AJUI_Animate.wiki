@@ -86,3 +86,17 @@ $animation2.bounceIn()
 </p>
 
 En cliquant sur le bouton, vous pourrez voir les deux rectangles s’animer simultanément !
+
+# AJUI_Animate classe
+
+Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New AJUI_Animation** par l'appel de la classe Animation. Les fonctions de la classe Animation utilisent les mêmes noms et les mêmes paramètres que pour les formules obtenable par **New AJUI_Animation**. Les valeurs par défaut sont également les mêmes.
+
+La seule différence en terme de code se trouvent lors de la création de l'instance : 
+
+````
+  //avec les formules
+    $myAnim:=new AJUI_Animation ()
+
+  //avec la classe
+    $myAnim:= AJUI_Animate.new ()
+````
