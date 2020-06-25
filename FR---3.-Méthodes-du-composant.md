@@ -4,6 +4,9 @@ Retourne le numéro de version du composant.
 **New Animation** ( ) -> Object :
 Retourne un objet qui contient l’ensemble des fonctions membres utilisables (Effets).
 
+**AJUI_Animate** ( ) -> Class :
+Cette méthode remplace New Animation à partir de la V18R3, elle permet de retourner la classe Animation. Les fonctions de la classe sont identiques aux formules
+
 **formGetObjectsCoordinates** ( ) :
 Cette méthode 4D récupère dans la variable objet **Form.AJUI_Animate_formObjects** l’ensemble des objets du formulaire courant ainsi que leurs coordonnées.
 
