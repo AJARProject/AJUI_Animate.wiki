@@ -22,7 +22,7 @@ Vous allez ensuite définir l’effet d’animation voulu.
 
 Dans la méthode objet du Bouton du formulaire, nous allons écrire le code suivant :
 
-```
+```4d
 C_OBJECT($animation)
 $animation:=New Animation
 $animation.target:="Rectangle"
@@ -31,7 +31,7 @@ $animation.bounce()
 
 La méthode **New Animation** va retourner une variable objet 4D contenant l’ensemble des fonctions membres à disposition.
 
-```
+```4d
 C_OBJECT($animation)
 $animation:= New Animation
 ```
@@ -40,7 +40,7 @@ Dans cet objet, vous allez pouvoir éditer plusieurs propriétés qui dépendron
 
 À présent il faut définir l’objet de formulaire qui sera l’objet à animer. Ici ce sera l’objet nommé "Rectangle":
 
-```
+```4d
 $animation.target:="Rectangle"
 ```
 
@@ -66,7 +66,7 @@ Nous allons maintenant lancer deux animations simultanément.  Pour cela nous al
 
 Dans la méthode objet du Bouton du formulaire, nous allons ajouter le code suivant :
 
-```
+```4d
 C_OBJECT($animation)
 $animation:=New Animation
 $animation.target:="Rectangle"
@@ -93,7 +93,7 @@ Depuis la V18R3, vous pouvez remplacer l'instance retournée par **New Animation
 
 La seule différence en terme de code se trouvent lors de la création de l'instance : 
 
-````
+````4d
   //avec les formules
     $myAnim:=new Animation ()
 
