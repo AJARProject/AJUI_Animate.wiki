@@ -11,18 +11,21 @@ La fonction membre `floatingLabel` veillera à afficher une étiquette flottante
 	- Réglez la visibilité sur invisible.
 	- Activez l'événement onClick et utilisez ce code :
 
+```4d
 			$evt:=Form event code
 			Case of 
 				: ($evt=On Clicked)
 					GOTO OBJECT(*;Replace string(OBJECT Get name(Object current);"_Flabel_obj";""))
 			End case 
-		Ce code permettra de sélectionner la zone de saisie qui se trouve sous le Floating Label.
-		Nous utilisons cette astuce parce que nous allons utiliser le label comme Placeholder qui sera alors situé en haut de la zone de saisie.
+```4d
+Ce code permettra de sélectionner la zone de saisie qui se trouve sous le Floating Label.
+Nous utilisons cette astuce parce que nous allons utiliser le label comme Placeholder qui sera alors situé en haut de la zone de saisie.
 
 2. Ensuite, vous devez activer quelques événements dans vos zone de saisie :
 	- On Load, On Getting Focus, On Losing Focus et On After Edit
 	- vous pouvez ensuite écrire ce genre de code pour définir le comportement du Floating Label :
 
+```4d
 			$evt:=Form event code
 			Case of 
 				: ($evt=On Load)
@@ -32,6 +35,7 @@ La fonction membre `floatingLabel` veillera à afficher une étiquette flottante
 					Form.FLabel1.duration:=1100
 			End case 
 			Form.FLabel1.floatingLabel()
+```
 
 ### Propriétés
 Voici la liste des propriétés disponibles.
