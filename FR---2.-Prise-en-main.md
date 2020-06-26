@@ -46,7 +46,7 @@ $animation.target:="Rectangle"
 
 Et enfin nous allons faire appel à la fonction membre **"bounce"** qui définira l’animation à effectuer :
 
-```
+```4d
 $animation.bounce()
 ```
 
