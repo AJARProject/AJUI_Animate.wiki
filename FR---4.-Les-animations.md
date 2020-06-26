@@ -17,7 +17,7 @@ Voici l’ensemble des propriétés utilisées par les différentes fonctions me
 
 Les valeurs associées à ces propriétés sont bien sûr modifiables si vous le souhaitez. Par exemple pour changer l’offset de l’animation **bounceInUp** il vous suffira de définir l’offset désiré en écrivant le code suivant : 
 
-```
+```4d
 C_OBJECT($animation)
 $animation:=New Animation 
 $animation.target:="Rectangle"
