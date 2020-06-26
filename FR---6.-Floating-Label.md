@@ -17,7 +17,7 @@ La fonction membre `floatingLabel` veillera à afficher une étiquette flottante
 				: ($evt=On Clicked)
 					GOTO OBJECT(*;Replace string(OBJECT Get name(Object current);"_Flabel_obj";""))
 			End case 
-```4d
+```
 Ce code permettra de sélectionner la zone de saisie qui se trouve sous le Floating Label.
 Nous utilisons cette astuce parce que nous allons utiliser le label comme Placeholder qui sera alors situé en haut de la zone de saisie.
 
