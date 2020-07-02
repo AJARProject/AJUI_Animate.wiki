@@ -43,7 +43,7 @@ Voici la liste des propriétés disponibles.
 | --- | --- | --- |
 |target|String | Nom de l'objet du formulaire 4D qui sera la cible de l'opération.|
 |activeColor|String|(optionnel) La couleur active lorsque la zone de saisie reçois le focus. Par défaut, la couleur correspond à celle de FLabel_obj.|
-|inactiveColor|String|(optionnel) La couleur lorsque la zone de saisie n'a pas le focus. Par défaut, elle sera #AAAAAA.|
+|inactivColor|String|(optionnel) La couleur lorsque la zone de saisie n'a pas le focus. Par défaut, elle sera #AAAAAA.|
 |fontSize| Longint |(optionnel) La taille de la police du label. Par défaut, cela sera la taille de la police du FLabel_obj.|
 |placeholder|String|(optionnel) Le Placeholder sera utilisé comme label. Par défaut, il s'agit du Placeholder du target. |
 |offset| Longint |(optionnel) Espace entre le target et le label. Par défaut, il est de 3 pixels. |
