@@ -42,6 +42,7 @@ Voici la liste des propriétés disponibles.
 |Propriétés | Types | Descriptions |
 | --- | --- | --- |
 |target|String | Nom de l'objet du formulaire 4D qui sera la cible de l'opération.|
+|formPath|String | Cette propriété est utilise si vous assigné une expression à votre variable formulaire via la notation à point et à la variable "Form". Vous pouvez passer un chemin d'attribut. Par exemple : "entity.firstname" ou "myValue". Cela va chercher dans la variable "Form" si la valeur est trouvée. |
 |activeColor|String|(optionnel) La couleur active lorsque la zone de saisie reçois le focus. Par défaut, la couleur correspond à celle de FLabel_obj.|
 |inactivColor|String|(optionnel) La couleur lorsque la zone de saisie n'a pas le focus. Par défaut, elle sera #AAAAAA.|
 |fontSize| Longint |(optionnel) La taille de la police du label. Par défaut, cela sera la taille de la police du FLabel_obj.|
@@ -53,4 +54,4 @@ Voici la liste des propriétés disponibles.
 |placeholderFontColor|String|(optionnel) Couleur de la police du placeholder. Par défaut, ce sera #AAAAAA.|
 |animationType|String|(optionnel) Le type d'animation que vous souhaitez utiliser lorsque le placeholder est remplacé par un label. La liste des animations se trouve dans le Lab, dans l'exemple **HDI Object Animation**. Voici la liste des animations disponibles. [Animation Types](https://github.com/AJARProject/AJUI_Animate/wiki/7.-Animation-Type)|
 |duration|Longint|(optionnel) Durée de la transition. Par défaut, elle est de 700 millisecondes.|
-|followTarget| boolean |(optionnel) Si vrai, quand le target a l'option move activé pour un redimensionnement du formulaire, alors le floating label l'active aussi. Vrai par défaut |
+|followTarget| boolean |(optionnel) Si vrai, quand le target a l'option move activé pour un redimensionnement du formulaire, alors le floating label l'active aussi. Vrai par défaut. |
