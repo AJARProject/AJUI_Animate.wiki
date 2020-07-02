@@ -1,1 +1,1 @@
-AJUI Animate 1.0.0 - Thursday, 25 June 2020
+AJUI Animate 1.0.1 - Thursday, 02 July 2020
