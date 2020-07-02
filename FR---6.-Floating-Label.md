@@ -53,3 +53,4 @@ Voici la liste des propriétés disponibles.
 |placeholderFontColor|String|(optionnel) Couleur de la police du placeholder. Par défaut, ce sera #AAAAAA.|
 |animationType|String|(optionnel) Le type d'animation que vous souhaitez utiliser lorsque le placeholder est remplacé par un label. La liste des animations se trouve dans le Lab, dans l'exemple **HDI Object Animation**. Voici la liste des animations disponibles. [Animation Types](https://github.com/AJARProject/AJUI_Animate/wiki/7.-Animation-Type)|
 |duration|Longint|(optionnel) Durée de la transition. Par défaut, elle est de 700 millisecondes.|
+|followTarget| boolean |(optionnel) Si vrai, quand le target a l'option move activé pour un redimensionnement du formulaire, alors le floating label l'active aussi. Vrai par défaut |
